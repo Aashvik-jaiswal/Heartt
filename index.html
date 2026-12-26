@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#241226">
+  <title>Aashvik's Heart Beats For You</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main class="card">
+    <section class="intro" id="intro">
+      <div class="kicker">A little message from the heart</div>
+      <h1>Someone makes my heart smile…</h1>
+      <p class="subtitle">Enter their name and let the magic begin.</p>
+      <form id="name-form">
+        <label class="sr-only" for="name-input">Enter a name</label>
+        <input id="name-input" type="text" maxlength="36"
+               placeholder="Their name…" autocomplete="off">
+        <div class="no-entry-banner" id="no-entry-banner" role="alert" aria-live="assertive" hidden>
+          <span class="no-entry-icon" aria-hidden="true">⛔</span>
+          <span><strong>NO ENTRY</strong><small>That name doesn't unlock this heart. Try again.</small></span>
+        </div>
+        <button type="submit">Open your surprise <span aria-hidden="true">♡</span></button>
+      </form>
+    </section>
+
+    <section class="reveal" id="reveal" aria-live="polite" hidden>
+      <div class="kicker">A little truth worth sharing</div>
+      <h2 class="headline">AASHVIK'S HEART BEATS FOR</h2>
+      <span class="person" id="person-name"></span>
+      <div class="heart-stage" id="heart-stage" aria-hidden="true">
+        <div class="heart-ring"></div>
+        <div class="heart"></div>
+      </div>
+      <p class="subtitle">Every beat carries a little love. ♡</p>
+      <div class="note">A melody, just for this moment</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
